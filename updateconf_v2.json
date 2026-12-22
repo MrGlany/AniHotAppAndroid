@@ -1,7 +1,7 @@
 {
   "notes": "Новая глоб. версия 7.x.x, чтобы заработало нужно установить обновление, подробнее читай на странице версии или в ленте AniHot App (Доступно для зарегистрированных)",
-  "url_notes": "https://github.com/MrGlany/AniHotAppAndroid/releases/tag/7.0.3r",
+  "url_notes": "https://github.com/MrGlany/AniHotAppAndroid/releases/tag/7.0.4r",
   "versions": [
-    ["7.0.3", "1e1c370c3afd7fcbb1a812a3ccc1fce93b8d00110011cccb323ba5210ac9407c", "https://github.com/MrGlany/AniHotAppAndroid/releases/download/7.0.3r/AniHot-7.0.3.apk"]
+    ["7.0.4", "dc7e0c9e1d26a8716da88e8c2753e4a775c52db0296abf90adfc81c807f22ee3", "https://github.com/MrGlany/AniHotAppAndroid/releases/download/7.0.4r/AniHot-7.0.4.apk"]
   ]
 }
